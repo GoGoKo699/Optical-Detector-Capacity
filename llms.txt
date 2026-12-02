@@ -34,6 +34,12 @@ width law and the local mean-stock profile use different operation classes.
 Correlated coherent reuse, preparation work, reset, and joint record/reference
 tradeoffs remain separate questions.
 
+A reference and coherent width can be budgeted in the same detector. For
+conservation of each combined collected-and-reference block number, the
+capacity is (1-1/m) log2 L + (1/m) min(log2 L,max(0.5 log2 L,log2(M+1)))
++ O_a(1), uniformly in energy, loss, width and stock. The loss-dependent
+converse and a finite conserving measurement appear in science/block_reference.md.
+
 Scientific route:
 - science/model.md: base access contract and detector-class definitions.
 - science/README.md: connected comparison and resource proof routes.
@@ -43,6 +49,8 @@ Scientific route:
 - science/coherent_measurements.md: phase purity identity, inherited quadratic
   design, selected Fourier setting with O(d) outcomes, and constant collective gap.
 - science/uniform_laws.md: exact uniform domain and certified optical comparison.
+- science/block_reference.md: joint width and reference stock, including the
+  loss-limited scalar converse and finite sector measurement.
 - science/detector_width.md: uniform number-preserving block-width capacity law,
   sector Fourier measurement, and passive-mixer comparison.
 - science/qubit_optical_bridge.md: certified separation under a two-photon cutoff.

@@ -189,10 +189,12 @@ $`(d-1)/(K+1)<1/4`$, so the
 is at most $`g(3\pi^2/64)`$. Since $`M/12\ge(M+1)/13`$, this branch gives
 
 ```math
-Q_{\rm loc}^{\rm mean}(E,M)\ge
-\max\!\left\{0,\min\{\log_2E,\log_2(M+1)\}-C_a^{\rm mean}\right\},
-\qquad
-C_a^{\rm mean}=4+\log_2(13/a)+g(3\pi^2/64).
+\begin{aligned}
+Q_{\rm loc}^{\rm mean}(E,M)
+&\ge\max\!\left\{0,\min\{\log_2E,\log_2(M+1)\}-C_a^{\rm mean}\right\},\\
+C_a^{\rm mean}
+&=4+\log_2(13/a)+g(3\pi^2/64).
+\end{aligned}
 ```
 
 For $`M<12`$ the same displayed lower bound follows from zero rate because

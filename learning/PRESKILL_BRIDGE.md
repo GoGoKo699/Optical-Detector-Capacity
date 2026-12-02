@@ -310,6 +310,26 @@ The remainder is uniform in $`m`$, signal energy, and inaccessible loss in the [
 
 This measurement class allows general operations within a fixed-number sector. A single predetermined passive mode mixer followed by ordinary occupation counting has the counting capacity. The same mixer can be moved through the identical splitters and its effect absorbed by the endpoint codes. See the [detector-width proof](../science/detector_width.md).
 
+<a id="block-reference"></a>
+## Price joint detection and the reference together
+
+Each detector block now includes an apparatus and preserves their combined total
+$`T=N_D+N_W`$. Within-sector occupations contribute up to $`(m-1)\log_2 L`$
+per block. The remaining rate comes from uncertainty in the received total.
+At width two and with vacuum apparatus, it contributes half a logarithm. With
+reference stock $`M=L^{3/4}`$, it contributes three quarters of a logarithm.
+The two-mode rate per mode increases from a leading $`3/4`$ to $`7/8`$.
+
+For the converse, first thin the received total using the same attenuation that
+simulates the inaccessible field. When loss sets the scale, bin received
+counts more coarsely as their local loss fluctuation grows. The entropy within
+each bin cancels against entropy already present in the thinned count. This
+leaves a first-absolute-moment estimate even for a large signal budget.
+For attainability, a finite superposition in the apparatus makes a conserved
+total compatible with several collected totals. A Fourier basis within that
+combined sector retains their coherence. See the [joint proof](../science/block_reference.md)
+for the exact rate and cutoff argument.
+
 <a id="synthesis"></a>
 ## Assemble the result and its boundaries
 
@@ -323,4 +343,4 @@ Thus photon-number coherence within an individual collected mode is enough for t
 
 The [finite certificates](../verification/README.md) evaluate proved inequalities. The unrestricted optical example uses a mean budget; the [two-photon example](../science/qubit_optical_bridge.md) imposes an additional per-mode cutoff. Neither is an experimental implementation or a numerical substitute for an all-input proof.
 
-The finite-reference analysis charges prepared reference photons and gives the local-conservation capacity profile to an additive constant. The [detector-width law](#detector-width) gives the corresponding rate tradeoff for joint number-preserving detection. The [interpretation](../science/interpretation.md) and [attribution](../references/RELATED_WORK.md) keep the underlying operation contracts, inherited ingredients, and unoptimized synthesis, preparation, and reset costs explicit.
+The finite-reference analysis charges prepared reference photons and gives the local-conservation capacity profile to an additive constant. The [detector-width law](#detector-width) gives the corresponding rate tradeoff for joint number-preserving detection. The [joint resource proof](../science/block_reference.md) explains which portion of the width-limited rate a charged reference recovers and treats both signal- and loss-limited operation. The [interpretation](../science/interpretation.md) and [attribution](../references/RELATED_WORK.md) keep the underlying operation contracts, inherited ingredients, and unoptimized synthesis, preparation, and reset costs explicit.

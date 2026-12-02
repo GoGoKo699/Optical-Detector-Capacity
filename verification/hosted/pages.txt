@@ -6,6 +6,7 @@ learning/PRESKILL_BRIDGE.md
 learning/README.md
 references/RELATED_WORK.md
 science/README.md
+science/block_reference.md
 science/capacity_reduction.md
 science/coherent_measurements.md
 science/counting_bounds.md
