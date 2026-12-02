@@ -107,6 +107,29 @@
         "M≥",
         "(a(a+c)E/c)1/2"
       ]
+    },
+    {
+      "path": "README.md",
+      "index": 42,
+      "source_sha256": "71042b9073b1de0b407acb0d08813d1a39e42a078998ca3c833d9dde08175134",
+      "required_text": [
+        "(E,b,M)",
+        "log2L",
+        "D(L,M)",
+        "Oa(1)"
+      ]
+    },
+    {
+      "path": "science/block_reference.md",
+      "index": 22,
+      "source_sha256": "1d0bb3a537718093df9f423cfd9e277d8e7bf0bb61bf0c92ea5a4a87bdf8ffd0",
+      "required_text": [
+        "(E,b,M)",
+        "log2L",
+        "D(L,M)",
+        "Oa(1)",
+        "log2(M+1)"
+      ]
     }
   ]
 }

@@ -4,7 +4,7 @@
 
 **Can reading lost light one mode at a time recover the leading quantum communication rate?** Yes, but photon counting and coherent measurements have different limits.
 
-A vacuum optical splitter sends a fraction $`a`$ of the signal to the receiver, a fraction $`b`$ to an inaccessible output, and $`c=1-a-b`$ to a helper. The helper measures its output and sends only a classical record to the receiver. The signal budget is $`E`$ mean photons per original mode. All detector classes permit arbitrary sender and receiver block codes.
+A vacuum optical splitter sends a fraction $`a`$ of the signal to the receiver, a fraction $`b`$ to an inaccessible output, and $`c=1-a-b`$ to a helper. The helper measures its output and sends only a classical record to the receiver. The signal budget is $`E`$ mean photons per original mode. All detector classes permit arbitrary sender and receiver block codes. A detector can recover rate by measuring more modes together or by supplying a prepared phase reference, with a joint capacity law for these two resources.
 
 For fixed $`0\lt a\lt 1`$, increasing energy and approaching complete collection give, uniformly with $`L=\min\{E,1/b\}`$ and $`1/0=\infty`$,
 
@@ -54,6 +54,17 @@ Counting supplies the half-logarithmic rate in this local detector model. A boun
 
 The [resource account](science/detector_resources.md) separately quantifies the required classical record, cutoff, and control accuracy. The [support-width bound](science/reference_width_bounds.md) distinguishes reference spread from mean stock, and the [conserving realization](science/finite_reference.md) makes the detector's photon exchange explicit. These results price prepared photons and transmitted records; they do not determine preparation work, reset cost, or sustained coherent reuse.
 
+## How do wider detectors and phase references work together?
+
+The [joint capacity law](science/block_reference.md) allows blocks of up to $`m`$ modes with a prepared reference budget of $`M`$ initial photons per original mode. Each detector preserves the total photon number of its collected modes and apparatus. Let $`D(L,M)=\min\{\log_2 L,\max\{\frac12\log_2 L,\log_2(M+1)\}\}`$. Then
+
+```math
+Q_{\le m}^{\rm ref}(E,b,M)
+=\left(1-\frac1m\right)\log_2 L+\frac1m D(L,M)+O_a(1).
+```
+
+The additive bounds are uniform in width, energy, loss, and stock. At width two, the leading coefficient rises from $`3/4`$ without reference photons to $`7/8`$ with $`M=L^{3/4}`$. At fixed width, reaching a bounded gap to the collective capacity requires and permits stock of order $`L`$, even when inaccessible loss limits $`L`$ below the signal budget. A finite detector uses one reference oscillator and a Fourier measurement inside each conserved sector. The converse includes correlated apparatus states and arbitrary endpoint codes.
+
 ## Finite-energy separation
 
 At $`a=1/4`$, $`b=1/10000`$, and $`E=10^6`$:
@@ -79,6 +90,7 @@ Start with the [physical model and claims](science/model.md), then follow the [c
 | Where does the qubit counting optimum first fail? | [Two-photon separation](science/qubit_optical_bridge.md) |
 | What is uniform as energy and inaccessible loss vary? | [Uniform laws](science/uniform_laws.md) |
 | What does a finite apparatus budget buy? | [Mean-reference capacity profile](science/reference_mean_bounds.md) and [connected resource proofs](science/README.md) |
+| How does reference stock change the benefit of detector width? | [Joint capacity law](science/block_reference.md) |
 | What remains outside the comparison, and which results are inherited? | [Interpretation](science/interpretation.md) and [related work](references/RELATED_WORK.md) |
 | How are the finite calculations reproduced? | [Verification](verification/README.md) |
 
@@ -89,7 +101,7 @@ Start with the [physical model and claims](science/model.md), then follow the [c
 | Account | Question and contribution |
 |---|---|
 | Partial Monitoring Capacity | Exact partially monitored capacities, including the optimum over predetermined product helper measurements in the qubit model and its strict separation from unrestricted collective measurements. |
-| Optical Detector Capacity | Counting versus coherent individual-mode measurements in the full optical model, the first failure of qubit counting optimality at a two-photon cutoff, the number-preserving detector-width law, and the stated detector-resource profiles. |
+| Optical Detector Capacity | Counting versus coherent individual-mode measurements in the full optical model, the first failure of qubit counting optimality at a two-photon cutoff, the number-preserving detector-width law, and the joint width and reference-stock profile. |
 
 The [qubit-to-optical bridge](science/qubit_optical_bridge.md) makes the comparison concrete. Counting optimality with at most one input excitation does not extend to two excitations or to unrestricted optical inputs. Coherence among photon numbers within one mode and joint measurements across channel uses are different operations; both projects retain arbitrary sender and receiver block codes. The inherited collective benchmark is credited to Partial Monitoring, while the optical detector, detector-width, and reference-budget results have their proofs here.
 
@@ -99,7 +111,7 @@ Each repository supplies its own model, scientific route, and thirty-milestone l
 
 The single educational anchor is **John Preskill, *Quantum Shannon Theory*, Chapter 10, arXiv:1604.07450v5** (updated June 2025; posted 8 July 2025). The [learning entrance](learning/README.md) gives a focused route rather than a whole-chapter assignment.
 
-The [30-milestone map](learning/MILESTONES.md) connects **14 background/preliminaries milestones** to **16 narrative/innovation milestones**. It progresses from optical states and entropy through the detector comparison to the width and finite-reference capacity laws. Every milestone has an understanding target, earlier dependencies, a conceptual connection, and source pointers.
+The [30-milestone map](learning/MILESTONES.md) connects **14 background/preliminaries milestones** to **16 narrative/innovation milestones**. It progresses from optical states and entropy through the detector comparison to the joint width and reference-stock law. Every milestone has an understanding target, earlier dependencies, a conceptual connection, and source pointers.
 
 The [Preskill bridge](learning/PRESKILL_BRIDGE.md) translates notation, works through an explicit counting channel, and explains the additional optical, finite-energy, and detector arguments. In particular, Preskill's one-use coherent-information quantity is not this project's individual-mode helper capacity. The science pages remain the authoritative proofs; the learning route does not replace their assumptions or primary-source attribution.
 

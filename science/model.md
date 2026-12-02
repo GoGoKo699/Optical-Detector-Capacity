@@ -60,6 +60,8 @@ The receiver can retain their entire classical record and use an arbitrary
 decoder. The case $`m=1`$ gives the counting capacity because every one-mode
 number sector is one-dimensional. The [detector-width proof](detector_width.md)
 states the corresponding rate and the scope of the passive-mixer comparison.
+The [charged block detector](block_reference.md) adds apparatus to each block's
+conserved total and determines the rate as a function of both width and stock.
 
 ## Entropy and notation
 

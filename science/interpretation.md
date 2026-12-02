@@ -59,10 +59,18 @@ coherent inputs and mixed encoders. The separate
 [first-moment proof](reference_mean_bounds.md) also prices mean reference energy
 without a variance assumption. In the energy-driven regime, linear initial mean
 stock is sufficient and necessary for a bounded additive rate gap; the complete
-mean-budget profile is determined to an additive constant. The block-width
-model supplies joint control within each detector block, and its
-conserving-sector construction acts directly on the collected modes.
-Repeated use of one coherent apparatus requires its own analysis.
+mean-budget profile is determined to an additive constant.
+
+The [joint width and stock law](block_reference.md) allows the detector to
+exchange photons with its prepared reference while preserving the combined
+block total. For fixed $`m`$, reference stock below the square-root scale
+leaves the leading coefficient of the vacuum-reference width law unchanged.
+Above that scale it reduces the residual scalar loss per block. A fixed-width
+detector approaches the collective capacity within a bounded gap when its
+stock reaches order $`\min\{E,1/b\}`$. Growing the width can reduce the
+required stock, and logarithmic width suffices with vacuum. The construction
+uses fresh references; repeated use of one coherent apparatus requires its
+own analysis.
 
 Photon counting is itself a non-Gaussian measurement. The separation is therefore not a no-go theorem for Gaussian measurements or a generic claim that non-Gaussian operations suffice. The constructed coherent POVM is one successful family; optimal Gaussian-helper capacity is not established here.
 

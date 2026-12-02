@@ -6,8 +6,7 @@ A detector produces a classical record and determines which photon-number
 coherences survive. The first question is how that choice changes communication
 capacity. The next question is how much of that advantage a detector can recover by
 jointly measuring a finite block while preserving its total photon number.
-A separate extension quantifies the prepared phase reference needed for
-coherent individual-mode detection. The [model](model.md) defines the base
+The reference analysis prices the prepared photons needed for coherent detection. The joint law combines width and stock in one detector model. The [model](model.md) defines the base
 comparison; each resource extension states its additional operation and budget
 constraints.
 
@@ -57,10 +56,15 @@ initial references independent of the signal. The [detector-width law](detector_
 uses block-total invariance on the collected signal modes. The mean-budget proof covers infinite reference variance;
 variance alone would not establish that mean-energy conclusion.
 
-The mean and width profiles use the energy-driven domain $`E\ge1`$,
-$`bE\le1`$, and $`0\le b\le\frac12\min\{a,1-a\}`$ at fixed $`a`$.
-The record tradeoff is a separate optimization. Combining the individual
-profiles does not establish a joint record-and-reference frontier.
+## Price block width and reference stock together
+
+The [joint capacity law](block_reference.md) gives the reference stock and width
+tradeoff when each detector preserves its combined apparatus and collected-light
+total. Within-sector structure supplies $`m-1`$ full logarithmic contributions
+per block. A conserved-count estimate bounds the remaining contribution also
+in the loss-limited regime $`E\gt1/b`$. The matching finite detector measures
+a shared reference and collected modes together in each sector. The
+[record-budget law](detector_resources.md) optimizes a separate resource.
 
 ## Attribution and verification
 

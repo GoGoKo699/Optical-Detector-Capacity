@@ -504,18 +504,18 @@ Every dependency points to an earlier milestone. The targets cover the connected
 **Sources:** Preskill §§10.1.1–10.1.2; 10.2.2; 10.7.1; [project bridge](PRESKILL_BRIDGE.md#local-reference); [scientific accounts](../science/reference_width_bounds.md), [mean-energy converse](../science/reference_mean_bounds.md).
 
 <a id="m30"></a>
-### M30 — Detector block width and mean-reference resources
+### M30 — Capacity with width and reference stock
 
 **Phase:** Narrative/innovation.
 
-**Central question:** What can a larger detector block or a larger local phase reference buy?
+**Central question:** How much of the remaining rate gap can a phase reference close at a fixed detector width?
 
-**Understanding target:** Reconstruct the matched mean-reference profile in its energy-driven domain. Then use the uniform detector-width law to explain when blockwise number-preserving detection has a bounded gap to the collective benchmark. State the measurement contract for each comparison.
+**Understanding target:** Combine the within-sector entropy from the width proof with the scalar count entropy from the joint resource proof. Explain how loss limits the latter even at large signal energy, then compute the change in leading rate for the two-mode example.
 
 **Dependencies:** [M16](#m16), [M20](#m20), [M24](#m24), [M25](#m25), [M26](#m26), [M28](#m28), [M29](#m29).
 
 **Story role:** Finish with the connected scientific contribution and its operational boundaries.
 
-**Conceptual connection:** Under separate local invariance the bounded-gap scale is linear in the signal mean for the prepared reference stock. Under blockwise total-number conservation with no reference exchange, the bounded-gap width scale is $`\log_2 L`$. These statements concern two specified detector classes.
+**Conceptual connection:** Width adds fixed-number sector degrees of freedom. A reference leaves several collected totals compatible with a single conserved apparatus-plus-light total. The measurement can then recover part of the scalar rate while preserving the combined total.
 
-**Sources:** Preskill §§10.10, [project bridge](PRESKILL_BRIDGE.md#synthesis), [mean-reference profile](../science/reference_mean_bounds.md), and [detector-width law](../science/detector_width.md).
+**Sources:** Preskill §10.10, [project bridge](PRESKILL_BRIDGE.md#block-reference), [detector-width law](../science/detector_width.md), and [joint width and stock law](../science/block_reference.md).
