@@ -19,8 +19,8 @@ jobs:
     runs-on: ubuntu-24.04
     timeout-minutes: 45
     env:
-      CAPTURE_REVISION: '0b391153f3ee1e96e215a49f5a9868292b03a8e2'
-      CAPTURE_TREE: '5e45590284aeb400e1a958889705cc14c02185bc'
+      CAPTURE_REVISION: 'a8f0ffc5778580ac7f39611cbd4c03877c4d705a'
+      CAPTURE_TREE: '7664321205de173465c15fdb51b243cdbaf103bc'
       PROBE_PAGE: 'science/block_reference.md'
       PAGES_FILE: 'verification/hosted/pages.txt'
       TEXT_CONTRACT: 'verification/hosted/math-contract.json'
